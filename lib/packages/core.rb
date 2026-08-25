@@ -18,9 +18,8 @@ class Core
 
   def self.print_result result
     result.each do |value|
-      print value.to_s
+      puts value.to_s
     end
-    puts ''
   end
 
   def self.unknown_param param
