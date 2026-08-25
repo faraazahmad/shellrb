@@ -40,7 +40,7 @@ class Cp
 
     def show_usage
       result = Set.new
-      result.add "usage:\t#{self.name.downcase} [-R] source_file target_file\n"
+      result.add "usage:\t#{self.name.downcase} [-R] source_file target_file"
       result.add "\t#{self.name.downcase} [-R] source_file ... target_directory"
       Core.print_result result
     end
